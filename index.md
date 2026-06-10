@@ -1,3 +1,1 @@
----
-title: Welcome to my blog!
----
+I am just starting to learn new things about this git.
